@@ -1,0 +1,8 @@
+.paper {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 0 6px #ddd;
+}

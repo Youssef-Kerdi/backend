@@ -1,0 +1,26 @@
+.home .quote {
+  font-style: italic;
+  color: #555;
+}
+
+.featuredGrid {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.featuredCard {
+  width: 220px;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 0 6px #ddd;
+  text-align: center;
+}
+
+.featuredCard img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}

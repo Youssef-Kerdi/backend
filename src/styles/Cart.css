@@ -1,0 +1,26 @@
+.cartList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cartItem {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: white;
+  padding: 8px;
+  border-radius: 6px;
+  box-shadow: 0 0 4px #eee;
+}
+
+.cartItem img {
+  width: 70px;
+  height: 90px;
+  object-fit: cover;
+}
